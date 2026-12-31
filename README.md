@@ -87,6 +87,10 @@ Elke machine is anders. Kijk in de geschiedenis van je stekker wat die van jou n
 - [Kobra Glass](https://github.com/Roy75/kobra-glass): een dashboard voor je telefoon met matglas en bewegend weer.
 - [Kobra Black](https://github.com/Roy75/kobra-black): een echt zwart thema voor Home Assistant.
 
+<p align="center">
+  <a href="https://youtube.com/shorts/0J3ys6CCReg"><img src="images/video-sneeuw.jpg" width="560" alt="Mijn dashboard sneeuwt mee, bekijk het filmpje op YouTube"></a>
+</p>
+
 ## Vraag of idee?
 
 Maak een [issue](https://github.com/Roy75/home-assistant-automations/issues) aan of laat een reactie achter onder het filmpje.

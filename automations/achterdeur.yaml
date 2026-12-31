@@ -1,0 +1,15 @@
+alias: Waarschuwing achterdeur open
+description: Melding om 22:00 als de achterdeur nog openstaat
+mode: single
+triggers:
+  - trigger: time
+    at: "22:00:00"
+conditions:
+  - condition: state
+    entity_id: binary_sensor.achterdeur
+    state: "on"
+actions:
+  - action: notify.mobile_app_telefoon
+    data:
+      title: "Vergeten?"
+      message: "De achterdeur is nog open"

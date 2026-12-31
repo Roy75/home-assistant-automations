@@ -1,0 +1,20 @@
+alias: Was is klaar
+description: Melding als de wasmachine 5 minuten bijna geen stroom meer gebruikt
+mode: single
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.wasmachine_vermogen
+    below: 5
+    for: "00:05:00"
+conditions:
+  - condition: numeric_state
+    entity_id: zone.home
+    above: 0
+  # Geen valse melding als de stekker even offline was
+  - condition: template
+    value_template: "{{ trigger.from_state.state | default('unknown') not in ['unknown', 'unavailable'] }}"
+actions:
+  - action: notify.mobile_app_telefoon
+    data:
+      title: "Wasmachine"
+      message: "De was is klaar"

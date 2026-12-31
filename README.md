@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" width="140" alt="Kobra Smart Home logo">
-</p>
-
-<h1 align="center">Home Assistant automations</h1>
-
-<p align="center">
-  Slim huis, simpel uitgelegd. De YAML bij mijn korte filmpjes, klaar om te kopiëren.
+  <img src="images/banner.jpg" alt="Home Assistant automations van Kobra Smart Home">
 </p>
 
 <p align="center">
@@ -13,6 +7,8 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licentie-MIT-blue" alt="Licentie: MIT"></a>
   <a href="https://ko-fi.com/roy75ha"><img src="https://img.shields.io/badge/Ko--fi-Trakteer%20op%20koffie-ff5e5b?logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 </p>
+
+Simpele Home Assistant automations bij mijn korte YouTube-filmpjes, met de YAML klaar om te kopiëren.
 
 ## Overzicht
 
@@ -85,6 +81,11 @@ De automation kijkt één keer per avond. Gaat de deur na 22:00 open, dan krijg 
 Elke machine is anders. Kijk in de geschiedenis van je stekker wat die van jou na het wassen nog verbruikt, en zet de grens daar net boven. Is er niemand thuis als de was klaar is, dan komt er ook later geen melding.
 
 <br clear="right">
+
+## Meer van Kobra
+
+- [Kobra Glass](https://github.com/Roy75/kobra-glass): een dashboard voor je telefoon met matglas en bewegend weer.
+- [Kobra Black](https://github.com/Roy75/kobra-black): een echt zwart thema voor Home Assistant.
 
 ## Vraag of idee?
 
